@@ -5,10 +5,15 @@ A console-based School Management System developed in C++ as a Programming Funda
 Features
 
 • Personal Profiles: Register students, teachers, and staff with unique IDs.
+
 • Attendance Management: Track student attendance days by class and daily teacher attendance (Present/Absent).
+
 • Academics & Results: Enter student marks (0–100) with automatic Pass/Fail evaluation.
+
 • Fee Challan & Payroll: Calculate remaining student fees and record monthly teacher salaries in Rs.
+
 • Complaint Logging: Record student complaints linked to roll numbers.
+
 • Record Search & Viewing: Look up individual student/teacher records or list all saved records.
 
 Technical Highlights
